@@ -1,0 +1,15 @@
+body{
+    font-family: jost, sans-serif;
+    font-weight: 400;
+    font-style: regular;
+}
+section {
+   padding: 5rem 0 5rem 0;
+}
+.navbar li a:hover{
+    color: #F0C419 !important; 
+}
+.section-1{
+    background-image: url('img/Rectangle 5.png');
+    background-repeat: round;
+}

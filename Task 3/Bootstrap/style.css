@@ -1,0 +1,69 @@
+body {
+    font-family: jost, sans-serif;
+    font-weight: 400;
+    font-style: regular;
+}
+
+section {
+    padding: 5rem 0 5rem 0;
+}
+
+.navbar li a:hover {
+    color: #F0C419 !important;
+}
+
+.section-1 {
+    background-image: url('img/Rectangle 5.png');
+    background-repeat: round;
+}
+
+.sec-1-content h1 {
+    font-size: 56px;
+    line-height: 72px;
+    letter-spacing: 1px;
+}
+
+.sec-1-content P {
+    width: 40%;
+}
+
+.box-1 {
+    background-color: #FFEAEA;
+}
+
+.box-2 {
+    background-color: #C1FFF8;
+}
+
+.box-3 {
+    background-color: #C9FFCB;
+}
+
+.box-4 {
+    background-color: #FAFFC0;
+}
+
+.mobile-view{
+    display: none;
+}
+
+/* Media Query */
+@media screen and (max-width:480px),
+(max-width:768px) {
+   section {
+    padding: 3rem 0 3rem 0;
+    }   
+    .section-1{
+        display: none;
+    }
+    .mobile-view{
+    background-image: url('img/Rectangle 5.png');
+    background-repeat: no-repeat;
+    display: block;
+    text-align: center;
+    }
+    .mobile-view-content h1{
+        font-size: 30px;
+        letter-spacing: 1px;
+    }
+}

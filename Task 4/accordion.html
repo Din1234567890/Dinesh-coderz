@@ -1,0 +1,774 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Logo Carousel</title>
+
+  <!-- jQuery -->
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <!-- Slick Carousel CSS -->
+  <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css"/>
+  <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick-theme.css"/>
+  <!-- Slick Carousel JS -->
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js"></script>
+
+  <style>
+    body {
+      background: #111;
+      color: #fff;
+      font-family: Arial, sans-serif;
+    }
+
+    .logo-carousel {
+      width: 90%;
+      margin: 50px auto;
+      padding: 20px;
+      background: #fff;
+      border-radius: 12px;
+    }
+
+    .logo-carousel img {
+      max-width: 140px;
+      height: auto;
+      margin: auto;
+      display: block;
+    }
+
+    .slick-prev:before,
+    .slick-next:before {
+      color: #a020f0; /* purple arrows */
+      font-size: 28px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="logo-carousel">
+    <div><img src="https://upload.wikimedia.org/wikipedia/commons/9/93/Wordpress_Blue_logo.png" alt="WordPress"></div>
+    <div><img src="https://seeklogo.com/images/O/optimizely-logo-5B942C3D7B-seeklogo.com.png" alt="Optimizely"></div>
+    <div><img src="https://images.g2crowd.com/uploads/product/image/social_landscape/social_landscape_4e2f4a22b3f84e6c8311318dd43259c3/contentstack.png" alt="Contentstack"></div>
+    <div><img src="https://seeklogo.com/images/S/sanity-logo-9E2F498BB8-seeklogo.com.png" alt="Sanity"></div>
+    <div><img src="https://upload.wikimedia.org/wikipedia/commons/9/93/Wordpress_Blue_logo.png" alt="WordPress"></div>
+  </div>
+
+  <script>
+    $(document).ready(function(){
+      $('.logo-carousel').slick({
+        slidesToShow: 4,          // number of logos visible
+        slidesToScroll: 1,
+        autoplay: true,
+        autoplaySpeed: 2000,
+        arrows: true,             // show prev/next arrows
+        dots: false,              // hide dots
+        responsive: [
+          {
+            breakpoint: 992, // tablets
+            settings: { slidesToShow: 3 }
+          },
+          {
+            breakpoint: 768, // mobile
+            settings: { slidesToShow: 2 }
+          },
+          {
+            breakpoint: 480, // small phones
+            settings: { slidesToShow: 1 }
+          }
+        ]
+      });
+    });
+  </script>
+
+</body>
+</html>
+
+
+
+
+    <section class="cxontology-main">
+      <div class="container" id="tab-cxontology">
+        <div class="text title--highlight">
+          <h1>A Partner with Focus</h1>
+          <p>
+            At CXO, we’re focused on building the relevant technology
+            capabilities to meet your customers’ needs and expand your brand’s
+            digital presence.
+          </p>
+        </div>
+        <div class="cxontology-block">
+          <div class="cxontology-menu scroll-hide mb-4">
+            <ul>
+              <li class="menu-item list-menu active">
+                <a href="javascript:void(0)" aria-label="Content Platforms" onclick="currentSlide(1, event)"
+                  >Content Platforms</a>
+              </li>
+              <li class="menu-item list-menu">
+                <a href="javascript:void(0)" aria-label="Commerce" onclick="currentSlide(2, event)">Commerce</a>
+              </li>
+              <li class="menu-item list-menu">
+                <a href="javascript:void(0)" aria-label="Core Frameworks" onclick="currentSlide(3, event)">Core Frameworks</a>
+              </li>
+              <li class="menu-item list-menu">
+                <a href="javascript:void(0)" aria-label="Data & Analytics" onclick="currentSlide(4, event)"
+                  >Data & Analytics</a
+                >
+              </li>
+              <li class="menu-item list-menu">
+                <a href="javascript:void(0)" aria-label="CRM & Customers" onclick="currentSlide(5, event)">CRM & Customers</a>
+              </li>
+              <li class="menu-item list-menu">
+                <a href="javascript:void(0)" aria-label="Marketing Automation" onclick="currentSlide(6, event)"
+                  >Marketing Automation</a
+                >
+              </li>
+            </ul>
+          </div>
+          <div class="mb-4 position-relative">
+            <div class="btn-action-partner btn-prev" id="left-arrow">
+              <button id="prev-menu" aria-label="previous" onclick="prevSlides()">
+                <i class="fa-solid fa-angle-left"></i>
+              </button>
+            </div>
+            <div class="menu-block_items flex-grow-1 d-flex">
+              <div
+                class="row_blk row gx-0 align-items-center flex-shrink-0 w-100"
+              >
+                <div class="d-flex">
+                  <div class="col-4 col-lg-3 text-center menu-item">
+                    <img src="./images_css/image 9.png" alt="sanity" />
+                  </div>
+                  <div class="col-4 col-lg-3 text-center menu-item">
+                    <img src="./images_css/image 10.png" alt="wordpress" />
+                  </div>
+                  <div class="col-4 col-lg-3 text-center menu-item">
+                    <img src="./images_css/image 8.png" alt="optimizely" />
+                  </div>
+                  <div class="col-4 col-lg-3 text-center menu-item">
+                    <img src="./images_css/image 11.png" alt="contentstack" />
+                  </div>
+                </div>
+                <div class="d-flex">
+                  <div class="col-4 col-lg-3 text-center menu-item">
+                    <img src="./images_css/image 8.png" alt="optimizely" />
+                  </div>
+                  <div class="col-4 col-lg-3 text-center menu-item">
+                    <img src="./images_css/image 9.png" alt="sanity" />
+                  </div>
+                  <div class="col-4 col-lg-3 text-center menu-item">
+                    <img src="./images_css/image 11.png" alt="contentstack" />
+                  </div>
+                  <div class="col-4 col-lg-3 text-center menu-item">
+                    <img src="./images_css/image 10.png" alt="wordpress" />
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="menu-block_items flex-grow-1 d-flex">
+              <div
+                class="row_blk row gx-0 align-items-center flex-shrink-0 w-100"
+              >
+                <div class="d-flex">
+                  <div class="col-4 col-lg-3 text-center menu-item">
+                    <img src="./images_css/image 10.png" alt="wordpress" />
+                  </div>
+                  <div class="col-4 col-lg-3 text-center menu-item">
+                    <img src="./images_css/image 11.png" alt="contentstack" />
+                  </div>
+                  <div class="col-4 col-lg-3 text-center menu-item">
+                    <img src="./images_css/image 9.png" alt="sanity" />
+                  </div>
+                  <div class="col-4 col-lg-3 text-center menu-item">
+                    <img src="./images_css/image 8.png" alt="optimizely" />
+                  </div>
+                </div>
+                <div class="d-flex">
+                  <div class="col-4 col-lg-3 text-center menu-item">
+                    <img src="./images_css/image 9.png" alt="sanity" />
+                  </div>
+                  <div class="col-4 col-lg-3 text-center menu-item">
+                    <img src="./images_css/image 11.png" alt="contentstack" />
+                  </div>
+                  <div class="col-4 col-lg-3 text-center menu-item">
+                    <img src="./images_css/image 8.png" alt="optimizely" />
+                  </div>
+                  <div class="col-4 col-lg-3 text-center menu-item">
+                    <img src="./images_css/image 10.png" alt="wordpress" />
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="menu-block_items flex-grow-1 d-flex">
+              <div
+                class="row_blk row gx-0 align-items-center flex-shrink-0 w-100"
+              >
+                <div class="d-flex">
+                  <div class="col-4 col-lg-3 text-center menu-item">
+                    <img src="./images_css/image 9.png" alt="sanity" />
+                  </div>
+                  <div class="col-4 col-lg-3 text-center menu-item">
+                    <img src="./images_css/image 11.png" alt="contentstack" />
+                  </div>
+                  <div class="col-4 col-lg-3 text-center menu-item">
+                    <img src="./images_css/image 8.png" alt="optimizely" />
+                  </div>
+                  <div class="col-4 col-lg-3 text-center menu-item">
+                    <img src="./images_css/image 10.png" alt="wordpress" />
+                  </div>
+                </div>
+                <div class="d-flex">
+                  <div class="col-4 col-lg-3 text-center menu-item">
+                    <img src="./images_css/image 8.png" alt="optimizely" />
+                  </div>
+                  <div class="col-4 col-lg-3 text-center menu-item">
+                    <img src="./images_css/image 10.png" alt="wordpress" />
+                  </div>
+                  <div class="col-4 col-lg-3 text-center menu-item">
+                    <img src="./images_css/image 9.png" alt="sanity" />
+                  </div>
+                  <div class="col-4 col-lg-3 text-center menu-item">
+                    <img src="./images_css/image 11.png" alt="contentstack" />
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="menu-block_items flex-grow-1 d-flex">
+              <div
+                class="row_blk row gx-0 align-items-center flex-shrink-0 w-100"
+              >
+                <div class="d-flex">
+                  <div class="col-4 col-lg-3 text-center menu-item">
+                    <img src="./images_css/image 9.png" alt="sanity" />
+                  </div>
+                  <div class="col-4 col-lg-3 text-center menu-item">
+                    <img src="./images_css/image 11.png" alt="contentstack" />
+                  </div>
+                  <div class="col-4 col-lg-3 text-center menu-item">
+                    <img src="./images_css/image 8.png" alt="optimizely" />
+                  </div>
+                  <div class="col-4 col-lg-3 text-center menu-item">
+                    <img src="./images_css/image 10.png" alt="wordpress" />
+                  </div>
+                </div>
+                <div class="d-flex">
+                  <div class="col-4 col-lg-3 text-center menu-item">
+                    <img src="./images_css/image 10.png" alt="wordpress" />
+                  </div>
+                  <div class="col-4 col-lg-3 text-center menu-item">
+                    <img src="./images_css/image 9.png" alt="sanity" />
+                  </div>
+                  <div class="col-4 col-lg-3 text-center menu-item">
+                    <img src="./images_css/image 11.png" alt="contentstack" />
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="menu-block_items flex-grow-1 d-flex">
+              <div
+                class="row_blk row gx-0 align-items-center flex-shrink-0 w-100"
+              >
+                <div class="d-flex">
+                  <div class="col-4 col-lg-3 text-center menu-item">
+                    <img src="./images_css/image 9.png" alt="sanity" />
+                  </div>
+                  <div class="col-4 col-lg-3 text-center menu-item">
+                    <img src="./images_css/image 8.png" alt="optimizely" />
+                  </div>
+                  <div class="col-4 col-lg-3 text-center menu-item">
+                    <img src="./images_css/image 10.png" alt="wordpress" />
+                  </div>
+                  <div class="col-4 col-lg-3 text-center menu-item">
+                    <img src="./images_css/image 11.png" alt="contentstack" />
+                  </div>
+                </div>
+                <div class="d-flex">
+                  <div class="col-4 col-lg-3 text-center menu-item">
+                    <img src="./images_css/image 9.png" alt="sanity" />
+                  </div>
+                  <div class="col-4 col-lg-3 text-center menu-item">
+                    <img src="./images_css/image 8.png" alt="optimizely" />
+                  </div>
+                  <div class="col-4 col-lg-3 text-center menu-item">
+                    <img src="./images_css/image 10.png" alt="wordpress" />
+                  </div>
+                  <div class="col-4 col-lg-3 text-center menu-item">
+                    <img src="./images_css/image 11.png" alt="contentstack" />
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="menu-block_items flex-grow-1 d-flex">
+              <div
+                class="row_blk row gx-0 align-items-center flex-shrink-0 w-100"
+              >
+                <div class="d-flex">
+                  <div class="col-4 col-lg-3 text-center menu-item">
+                    <img src="./images_css/image 10.png" alt="wordpress" />
+                  </div>
+                  <div class="col-4 col-lg-3 text-center menu-item">
+                    <img src="./images_css/image 11.png" alt="contentstack" />
+                  </div>
+                  <div class="col-4 col-lg-3 text-center menu-item">
+                    <img src="./images_css/image 9.png" alt="sanity" />
+                  </div>
+                  <div class="col-4 col-lg-3 text-center menu-item">
+                    <img src="./images_css/image 8.png" alt="optimizely" />
+                  </div>
+                </div>
+                <div class="d-flex">
+                  <div class="col-4 col-lg-3 text-center menu-item">
+                    <img src="./images_css/image 9.png" alt="sanity" />
+                  </div>
+                  <div class="col-4 col-lg-3 text-center menu-item">
+                    <img src="./images_css/image 11.png" alt="contentstack" />
+                  </div>
+                  <div class="col-4 col-lg-3 text-center menu-item">
+                    <img src="./images_css/image 8.png" alt="optimizely" />
+                  </div>
+                  <div class="col-4 col-lg-3 text-center menu-item">
+                    <img src="./images_css/image 10.png" alt="wordpress" />
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="btn-action-partner btn-next" onclick="nextSlides()">
+              <button id="next-menu" aria-label="next">
+                <i class="fa-solid fa-angle-right"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+        <div class="text-center view">
+          <button aria-label=" View Our Capabilities">
+            View Our Capabilities <i class="fa-solid fa-chevron-right"></i>
+          </button>
+        </div>
+      </div>
+ 
+      <div class="container" id="mobile-cxontology">
+        <div class="text title--highlight">
+          <h1>A Partner with Focus</h1>
+          <p>
+            At CXO, we’re focused on building the relevant technology
+            capabilities to meet your customers’ needs and expand your brand’s
+            digital presence.
+          </p>
+        </div>
+        <div class="cxontology-mobile">
+          <div>
+            <div class="mobile-text">
+              <span>Content Platforms</span>
+              <i class="fa-solid fa-angle-down"></i>
+            </div>
+ 
+            <div class="mobile-image">
+              <div class="row gap-2">
+                <div class="d-flex">
+                  <div
+                    class="col-4 d-flex justify-content-center align-items-center"
+                  >
+                    <img
+                      src="./images_css/image 8.png"
+                      alt="optimizely"
+                      class="img-fluid"
+                    />
+                  </div>
+                  <div
+                    class="col-4 d-flex justify-content-center align-items-center"
+                  >
+                    <img
+                      src="./images_css/image 10.png"
+                      alt="wordpress"
+                      class="img-fluid"
+                    />
+                  </div>
+                  <div
+                    class="col-4 d-flex justify-content-center align-items-center"
+                  >
+                    <img
+                      src="./images_css/image 9.png"
+                      alt="sanity"
+                      class="img-fluid"
+                    />
+                  </div>
+                </div>
+                <div class="d-flex mb-3">
+                  <div
+                    class="col-4 d-flex justify-content-center align-items-center"
+                  >
+                    <img
+                      src="./images_css/image 9.png"
+                      alt="sanity"
+                      class="img-fluid"
+                    />
+                  </div>
+                  <div
+                    class="col-4 d-flex justify-content-center align-items-center"
+                  >
+                    <img
+                      src="./images_css/image 11.png"
+                      alt="contentstack"
+                      class="img-fluid"
+                    />
+                  </div>
+                  <div
+                    class="col-4 d-flex justify-content-center align-items-center"
+                  >
+                    <img
+                      src="./images_css/image 8.png"
+                      alt="optimizely"
+                      class="img-fluid"
+                    />
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div>
+            <div class="mobile-text">
+              <span>Commerce</span>
+              <i class="fa-solid fa-angle-down"></i>
+            </div>
+            <div class="mobile-image">
+              <div class="row gap-2">
+                <div class="d-flex">
+                  <div
+                    class="col-4 d-flex justify-content-center align-items-center"
+                  >
+                    <img
+                      src="./images_css/image 8.png"
+                      alt="optimizely"
+                      class="img-fluid"
+                    />
+                  </div>
+                  <div
+                    class="col-4 d-flex justify-content-center align-items-center"
+                  >
+                    <img
+                      src="./images_css/image 11.png"
+                      alt="contentstack"
+                      class="img-fluid"
+                    />
+                  </div>
+                  <div
+                    class="col-4 d-flex justify-content-center align-items-center"
+                  >
+                    <img
+                      src="./images_css/image 9.png"
+                      alt="sanity"
+                      class="img-fluid"
+                    />
+                  </div>
+                </div>
+                <div class="d-flex mb-3">
+                  <div
+                    class="col-4 d-flex justify-content-center align-items-center"
+                  >
+                    <img
+                      src="./images_css/image 9.png"
+                      alt="sanity"
+                      class="img-fluid"
+                    />
+                  </div>
+                  <div
+                    class="col-4 d-flex justify-content-center align-items-center"
+                  >
+                    <img
+                      src="./images_css/image 11.png"
+                      alt="contentstack"
+                      class="img-fluid"
+                    />
+                  </div>
+                  <div
+                    class="col-4 d-flex justify-content-center align-items-center"
+                  >
+                    <img
+                      src="./images_css/image 8.png"
+                      alt="optimizely"
+                      class="img-fluid"
+                    />
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div>
+            <div class="mobile-text">
+              <span>Core Frameworks</span>
+              <i class="fa-solid fa-angle-down"></i>
+            </div>
+            <div class="mobile-image">
+              <div class="row gap-2">
+                <div class="d-flex">
+                  <div
+                    class="col-4 d-flex justify-content-center align-items-center"
+                  >
+                    <img
+                      src="./images_css/image 8.png"
+                      alt="optimizely"
+                      class="img-fluid"
+                    />
+                  </div>
+                  <div
+                    class="col-4 d-flex justify-content-center align-items-center"
+                  >
+                    <img
+                      src="./images_css/image 10.png"
+                      alt="wordpress"
+                      class="img-fluid"
+                    />
+                  </div>
+                  <div
+                    class="col-4 d-flex justify-content-center align-items-center"
+                  >
+                    <img
+                      src="./images_css/image 9.png"
+                      alt="sanity"
+                      class="img-fluid"
+                    />
+                  </div>
+                </div>
+                <div class="d-flex mb-3">
+                  <div
+                    class="col-4 d-flex justify-content-center align-items-center"
+                  >
+                    <img
+                      src="./images_css/image 9.png"
+                      alt="sanity"
+                      class="img-fluid"
+                    />
+                  </div>
+                  <div
+                    class="col-4 d-flex justify-content-center align-items-center"
+                  >
+                    <img
+                      src="./images_css/image 11.png"
+                      alt="contentstack"
+                      class="img-fluid"
+                    />
+                  </div>
+                  <div
+                    class="col-4 d-flex justify-content-center align-items-center"
+                  >
+                    <img
+                      src="./images_css/image 8.png"
+                      alt="optimizely"
+                      class="img-fluid"
+                    />
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div>
+            <div class="mobile-text">
+              <span>Data & Analytics</span>
+              <i class="fa-solid fa-angle-down"></i>
+            </div>
+            <div class="mobile-image">
+              <div class="row gap-2">
+                <div class="d-flex">
+                  <div
+                    class="col-4 d-flex justify-content-center align-items-center"
+                  >
+                    <img
+                      src="./images_css/image 8.png"
+                      alt="optimizely"
+                      class="img-fluid"
+                    />
+                  </div>
+                  <div
+                    class="col-4 d-flex justify-content-center align-items-center"
+                  >
+                    <img
+                      src="./images_css/image 10.png"
+                      alt="wordpress"
+                      class="img-fluid"
+                    />
+                  </div>
+                  <div
+                    class="col-4 d-flex justify-content-center align-items-center"
+                  >
+                    <img
+                      src="./images_css/image 9.png"
+                      alt="sanity"
+                      class="img-fluid"
+                    />
+                  </div>
+                </div>
+                <div class="d-flex mb-3">
+                  <div
+                    class="col-4 d-flex justify-content-center align-items-center"
+                  >
+                    <img
+                      src="./images_css/image 9.png"
+                      alt="sanity"
+                      class="img-fluid"
+                    />
+                  </div>
+                  <div
+                    class="col-4 d-flex justify-content-center align-items-center"
+                  >
+                    <img
+                      src="./images_css/image 11.png"
+                      alt="contentstack"
+                      class="img-fluid"
+                    />
+                  </div>
+                  <div
+                    class="col-4 d-flex justify-content-center align-items-center"
+                  >
+                    <img
+                      src="./images_css/image 8.png"
+                      alt="optimizely"
+                      class="img-fluid"
+                    />
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div>
+            <div class="mobile-text">
+              <span>CRM & Customers</span>
+              <i class="fa-solid fa-angle-down"></i>
+            </div>
+            <div class="mobile-image">
+              <div class="row gap-2">
+                <div class="d-flex">
+                  <div
+                    class="col-4 d-flex justify-content-center align-items-center"
+                  >
+                    <img
+                      src="./images_css/image 8.png"
+                      alt="optimizely"
+                      class="img-fluid"
+                    />
+                  </div>
+                  <div
+                    class="col-4 d-flex justify-content-center align-items-center"
+                  >
+                    <img
+                      src="./images_css/image 10.png"
+                      alt="wordpress"
+                      class="img-fluid"
+                    />
+                  </div>
+                  <div
+                    class="col-4 d-flex justify-content-center align-items-center"
+                  >
+                    <img
+                      src="./images_css/image 9.png"
+                      alt="sanity"
+                      class="img-fluid"
+                    />
+                  </div>
+                </div>
+                <div class="d-flex mb-3">
+                  <div
+                    class="col-4 d-flex justify-content-center align-items-center"
+                  >
+                    <img
+                      src="./images_css/image 9.png"
+                      alt="sanity"
+                      class="img-fluid"
+                    />
+                  </div>
+                  <div
+                    class="col-4 d-flex justify-content-center align-items-center"
+                  >
+                    <img
+                      src="./images_css/image 11.png"
+                      alt="contentstack"
+                      class="img-fluid"
+                    />
+                  </div>
+                  <div
+                    class="col-4 d-flex justify-content-center align-items-center"
+                  >
+                    <img
+                      src="./images_css/image 8.png"
+                      alt="optimizely"
+                      class="img-fluid"
+                    />
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div>
+            <div class="mobile-text" style="border: none !important">
+              <span>Marketing Automation</span>
+              <i class="fa-solid fa-angle-down"></i>
+            </div>
+            <div class="mobile-image">
+              <div class="row gap-2">
+                <div class="d-flex">
+                  <div
+                    class="col-4 d-flex justify-content-center align-items-center"
+                  >
+                    <img
+                      src="./images_css/image 8.png"
+                      alt="optimizely"
+                      class="img-fluid"
+                    />
+                  </div>
+                  <div
+                    class="col-4 d-flex justify-content-center align-items-center"
+                  >
+                    <img
+                      src="./images_css/image 10.png"
+                      alt="wordpress"
+                      class="img-fluid"
+                    />
+                  </div>
+                  <div
+                    class="col-4 d-flex justify-content-center align-items-center"
+                  >
+                    <img
+                      src="./images_css/image 9.png"
+                      alt="sanity"
+                      class="img-fluid"
+                    />
+                  </div>
+                </div>
+                <div class="d-flex mb-3">
+                  <div
+                    class="col-4 d-flex justify-content-center align-items-center"
+                  >
+                    <img
+                      src="./images_css/image 9.png"
+                      alt="sanity"
+                      class="img-fluid"
+                    />
+                  </div>
+                  <div
+                    class="col-4 d-flex justify-content-center align-items-center"
+                  >
+                    <img
+                      src="./images_css/image 11.png"
+                      alt="contentstack"
+                      class="img-fluid"
+                    />
+                  </div>
+                  <div
+                    class="col-4 d-flex justify-content-center align-items-center"
+                  >
+                    <img
+                      src="./images_css/image 8.png"
+                      alt="optimizely"
+                      class="img-fluid"
+                    />
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="text-center view mt-5">
+          <button aria-label="View Our Capabilities" type="button">
+            View Our Capabilities <i class="fa-solid fa-chevron-right"></i>
+          </button>
+        </div>
+      </div>
+    </section>
+ 
